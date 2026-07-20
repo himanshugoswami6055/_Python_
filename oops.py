@@ -46,3 +46,25 @@ house1.display()
 print(house.get_location())
 print(house.location)
 print(house1.get_pincode())
+
+
+               ######   abstraction   ######
+
+from abc import ABC, abstractmethod
+
+class Vehicle(ABC):
+    @abstractmethod
+    def start(self):
+        pass
+
+    @abstractmethod
+    def stop(self):
+        pass
+
+class Car(Vehicle):
+    def start(self):
+        print("Car started")
+
+    def stop(self):
+        print("Car stopped")
+
